@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orcanizer Support</title>
+  <meta name="description" content="Help and contact for Orcanizer, a task, calendar and notes organizer by Alcedo Studio." />
+  <meta name="theme-color" content="#4477A9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #4477A9;
+      --navy: #163A5C;
+      --text: #1F2832;
+      --button: #4477A9;
+      --muted: #CFE2F1;
+      --soft: #E3EEF8;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2.5rem 1rem 3rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .wrap { max-width: 760px; margin: 0 auto; }
+
+    header { text-align: center; color: var(--white); margin-bottom: 1.75rem; }
+
+    .wordmark {
+      display: inline-block;
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.18em;
+      background: var(--white);
+      color: var(--bg);
+      padding: 0.35rem 1rem;
+      border-radius: 20px;
+      box-shadow: 0 4px 0 var(--muted);
+    }
+
+    header h1 {
+      font-weight: 800;
+      font-size: 2.4rem;
+      line-height: 1.15;
+      margin: 1rem 0 0.25rem;
+    }
+
+    header p { margin: 0; color: var(--muted); font-weight: 700; }
+
+    .card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 2rem 1.75rem;
+      box-shadow: 0 6px 0 var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 1.35rem;
+      margin: 0 0 0.5rem;
+    }
+
+    a { color: var(--button); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .contact {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 6px 0 #0B2236;
+    }
+
+    .contact h2 { color: var(--white); }
+
+    .contact a.email {
+      display: inline-block;
+      margin: 0.5rem 0 0.75rem;
+      background: var(--white);
+      color: var(--bg);
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 16px;
+      box-shadow: 0 6px 0 var(--muted);
+      word-break: break-all;
+    }
+
+    .contact a.email:hover { text-decoration: none; }
+    .contact p { margin: 0.4rem 0; }
+    .contact .hint { color: var(--muted); font-size: 0.95rem; }
+
+    details {
+      border-top: 1px solid var(--soft);
+      padding: 0.8rem 0;
+    }
+
+    details:last-of-type { border-bottom: 1px solid var(--soft); }
+
+    summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--navy);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--bg); font-weight: 800; font-size: 1.3rem; line-height: 1; }
+    details[open] summary::after { content: "–"; }
+
+    details p, details ul { margin: 0.5rem 0 0; }
+    details ul { padding-left: 1.25rem; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    footer a { color: var(--white); }
+
+    @media (max-width: 480px) {
+      body { padding-top: 1.5rem; }
+      header h1 { font-size: 1.9rem; }
+      .card { padding: 1.5rem 1.15rem; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="wordmark">ORCANIZER</span>
+      <h1>Support</h1>
+      <p>Tasks, calendar and notes in one calm place.</p>
+    </header>
+
+    <section class="card contact">
+      <h2>Contact us</h2>
+      <p>Thank you for using <strong>Orcanizer</strong>! If you run into a problem or have feedback, write to us:</p>
+      <a class="email" href="mailto:alcedostudio@gmail.com?subject=Orcanizer%20support">alcedostudio@gmail.com</a>
+      <p class="hint">To help us fix things faster, please include your device model, OS version and the app version.</p>
+      <p class="hint">We aim to respond within 1–2 business days.</p>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+
+      <details>
+        <summary>Reminders don’t arrive</summary>
+        <ul>
+          <li>Check that notifications are allowed: in the app, open <strong>Settings → Notifications</strong>. If the permission row says it is not allowed, tap it to open your device settings.</li>
+          <li>Make sure the <strong>Reminders</strong> switch in Settings is on.</li>
+          <li>Android: allow <strong>Exact alarms</strong> in Settings so reminders come exactly on time. Without it, the system may deliver them a little late.</li>
+          <li>Android: some phones stop background work to save battery. If reminders are late, set Orcanizer’s battery usage to “Unrestricted” or “Don’t optimize” in your phone’s settings.</li>
+          <li>Reminders are never set in the past. A task with a date but no time is reminded at the default time (09:00, changeable in Settings).</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>How do I add a widget?</summary>
+        <ul>
+          <li><strong>Android:</strong> touch and hold an empty spot on the home screen, choose <strong>Widgets</strong>, find Orcanizer and drag <strong>Today</strong> or <strong>Next up</strong> to the home screen.</li>
+          <li><strong>iPhone:</strong> touch and hold the home screen, tap <strong>+</strong> (or <strong>Edit → Add Widget</strong>), search for Orcanizer, pick a size and tap <strong>Add Widget</strong>.</li>
+        </ul>
+        <p>Open the app once so the widget can show your day. You can tick tasks off right in the widget.</p>
+      </details>
+
+      <details>
+        <summary>How do repeating tasks and events work?</summary>
+        <p>Set <strong>Repeat</strong> in the task or event form. When you complete a repeating task, a completed copy is kept for your history and the task moves to its next date. When you change or delete one occurrence of a repeating event, the app asks whether to apply it to <strong>this event</strong>, <strong>this and following events</strong>, or <strong>all events</strong>.</p>
+      </details>
+
+      <details>
+        <summary>I deleted something by mistake</summary>
+        <p>Right after deleting, tap <strong>Undo</strong> in the message at the bottom of the screen. It is shown for 5 seconds. After that the item can’t be restored.</p>
+      </details>
+
+      <details>
+        <summary>Do I need an account? Does Orcanizer sync between devices?</summary>
+        <p>No account is needed, and the app works fully offline. Your data is stored only on your device and is not synced between devices. If you move to a new phone, your device’s own backup (Google backup or iCloud) may carry the data over.</p>
+      </details>
+
+      <details>
+        <summary>How do I change the language, theme or first day of the week?</summary>
+        <p>Open <strong>Settings</strong> (the gear on the Today screen). Language, theme, time format and the first day of the week change at once, without restarting the app.</p>
+      </details>
+
+      <details>
+        <summary>Times look wrong after travelling</summary>
+        <p>Events with a time keep their real moment and are shown in your current time zone. Tasks and all-day events stay on the same local date and time wherever you are. Reminders are adjusted automatically when the time zone changes.</p>
+      </details>
+
+      <details>
+        <summary>How do I delete all my data?</summary>
+        <p>Open <strong>Settings → Delete all data</strong> and confirm. All tasks, events, notes and settings are removed from the device. This can’t be undone.</p>
+      </details>
+
+      <details>
+        <summary>What data do you collect? How do I turn off statistics?</summary>
+        <p>Your tasks, events and notes stay on your device. The app sends only anonymous usage statistics, never what you write. You can turn them off in <strong>Settings → Send anonymous statistics</strong>. Read the details in our <a href="https://magtuz.github.io/orcanizer-privacy-policy/">Privacy Policy</a>.</p>
+      </details>
+
+      <p style="margin-top:1.25rem">— The Orcanizer Team</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Alcedo Studio · <a href="https://magtuz.github.io/orcanizer-privacy-policy/">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
